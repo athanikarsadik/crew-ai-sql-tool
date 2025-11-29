@@ -1,0 +1,13 @@
+streamlit 
+langchain 
+langchain-openai 
+python-dotenv 
+pyodbc 
+sqlalchemy
+langchain_community
+langgraph
+langchain_openai
+streamlit_chat
+pyprojroot
+psycopg2
+langchain-google-genai 
